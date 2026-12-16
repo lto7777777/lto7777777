@@ -2,3 +2,4 @@
 .*/
 !.github/
 assets/_*.html
+*.bak

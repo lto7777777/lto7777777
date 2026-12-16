@@ -1,0 +1,4 @@
+# local tooling directories and scratch previews
+.*/
+!.github/
+assets/_*.html

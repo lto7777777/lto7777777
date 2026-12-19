@@ -58,8 +58,9 @@
 
   <rect x="72" y="208" width="560" height="2" fill="url(#rule)"/>
 
-  <text x="74" y="250" font-family="Consolas, Menlo, Monaco, monospace" font-size="15" fill="#e6ebf3" letter-spacing="0.3">AI security &#183; Malware analysis (beginner) &#183; Bug bounty (beginner)</text>
-  <text x="74" y="278" font-family="Consolas, Menlo, Monaco, monospace" font-size="15" fill="#97a3b3" letter-spacing="0.3">CVE-2026-140085 &#183; Canonical LXD &#183; CVSS 7.3 High</text>
+  <text x="74" y="246" font-family="Consolas, Menlo, Monaco, monospace" font-size="15" fill="#e6ebf3" letter-spacing="0.3">AI security &#183; Malware analysis (beginner) &#183; Bug bounty (beginner)</text>
+  <text x="74" y="274" font-family="Consolas, Menlo, Monaco, monospace" font-size="15" fill="#37e28a" letter-spacing="0.3">Best Paper Award &#183; IEEE RIVF 2026</text>
+  <text x="74" y="302" font-family="Consolas, Menlo, Monaco, monospace" font-size="15" fill="#97a3b3" letter-spacing="0.3">CVE-2026-140085 &#183; Canonical LXD &#183; CVSS 7.3 High</text>
 
   <rect x="0" y="354" width="1280" height="6" fill="url(#hair)"/>
 </svg>

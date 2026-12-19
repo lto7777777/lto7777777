@@ -1,7 +1,8 @@
 <img src="assets/banner.svg" alt="Pham Huu Minh / lto7777777 — AI enthusiast, AI security" width="100%">
 
-AI enthusiast. Cyber security graduate from USTH in Hanoi, working on malware analysis and
-bug bounty. Beginner at both, and I'd rather write that down than oversell it.
+AI enthusiast. Cyber security graduate from USTH in Hanoi, now interning on EV security at
+VinFast. Beginner at malware analysis and bug bounty, and I'd rather write that down than
+oversell it.
 
 <details>
 <summary><b>Security advisories</b> &nbsp;—&nbsp; 1 published CVE, 7.3 High in Canonical LXD</summary>
@@ -20,11 +21,11 @@ execution as root. Assigned by Canonical as CNA. Credited reporter.
 </details>
 
 <details>
-<summary><b>Research</b> &nbsp;—&nbsp; 3 papers, 2 accepted</summary>
+<summary><b>Research</b> &nbsp;—&nbsp; 3 papers, Best Paper at IEEE RIVF 2026</summary>
 
 <br>
 
-- **When Benign Software Looks Malicious: Software-Group-Disjoint Evaluation of Static Infostealer Triage** — *accepted*, IEEE RIVF 2026
+- **When Benign Software Looks Malicious: Software-Group-Disjoint Evaluation of Static Infostealer Triage** — **Best Paper Award**, IEEE RIVF 2026
 - **When Benign Sampling Manufactures Temporal Collapse in Malicious-Package Detection** — *accepted*, EAI INISCOM 2027 (Springer LNICST)
 - **SecEvalBench: A Reproducible Audit of Protocol-Induced Performance Gaps in Security-ML** — *under review*, ICCIES 2027 (Springer)
 
@@ -83,16 +84,21 @@ across web, reverse engineering, forensics and binary exploitation.
 </details>
 
 <details>
-<summary><b>Experience</b> &nbsp;—&nbsp; Viettel Networks, FPT Securities</summary>
+<summary><b>Experience</b> &nbsp;—&nbsp; VinFast, Viettel Networks, FPT Securities</summary>
 
 <br>
 
-**Security Research Intern** — Viettel Networks, IT Department *(Feb–Jun 2026)*
+**Security Intern** — VinFast, EV security *(Dec 2026 – present)*  
+In-vehicle AI assistant security: assessing the AI assistant embedded in the vehicle, where a
+natural-language interface reaches vehicle functions and connected services. Plus penetration
+testing and vulnerability assessment against in-scope systems.
+
+**Security Research Intern** — Viettel Networks, IT Department *(Feb–Jun 2026)*  
 Active Directory attack and defense in lab: Kerberoasting, AS-REP roasting, DCSync, DCShadow,
 Golden/Silver Ticket, ACL abuse, delegation. BloodHound, Rubeus, Impacket, Mimikatz, Cobalt Strike.
 Defensive side: tiered admin, LAPS, Protected Users, Authentication Silos, event-log signals.
 
-**IT Network & Infrastructure Intern** — FPT Securities (FPTS) *(Nov 2025–Feb 2026)*
+**IT Network & Infrastructure Intern** — FPT Securities (FPTS) *(Nov 2025–Feb 2026)*  
 Core networking and network security, virtualized networking, VLAN segmentation, ACL, VPN, AAA.
 Performance evaluation: Excellent.
 

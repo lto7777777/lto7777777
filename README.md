@@ -50,8 +50,9 @@ thesis; it scored 16.8/20, the highest in that defense session.
 **SecEvalBench** — a leakage and drift auditor for security-ML detectors, calibrated against
 synthetic corpora with known inflation before being pointed at anything real. Across 5,104 PyPI
 packages and 5,149 Windows PE binaries, near-duplicate leakage inflates macro-F1 by +0.031 and
-+0.017. An apparent 0.37 temporal collapse falls to 0.08 once the training prior is matched to
-the test prior. Reports the significance test that disagrees, too.
++0.017. An apparent 0.37 temporal collapse turned out to be confounded by class balance. With the
+test set and training size fixed, changing only the malware share in training moves macro-F1 from
+0.58 to 0.84, while ROC-AUC barely moves. Reports the significance test that disagrees, too.
 
 **GraphGuard** — malicious PyPI package detection under three progressively realistic protocols
 (random stratified, temporal, family-holdout) to measure how far random splits overstate accuracy.
